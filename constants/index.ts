@@ -200,6 +200,33 @@ export const OTHER_SKILL = [
   },
 ] as const;
 
+export const AI_SKILL = [
+  {
+    skill_name: "LLMs",
+    image: "llm.svg",
+    width: 80,
+    height: 80,
+  },
+  {
+    skill_name: "AI Agents",
+    image: "ai-agents.svg",
+    width: 80,
+    height: 80,
+  },
+  {
+    skill_name: "RAG",
+    image: "rag.svg",
+    width: 80,
+    height: 80,
+  },
+  {
+    skill_name: "Prompt Engineering",
+    image: "prompt.svg",
+    width: 80,
+    height: 80,
+  },
+] as const;
+
 export const PROJECTS = [
   {
     title: "Nexuscale.ai — Elixir & Phoenix Backend",

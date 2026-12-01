@@ -24,6 +24,20 @@ type ExperienceItem = {
 
 const experiences: ExperienceItem[] = [
   {
+    title: "Software Engineer",
+    companyName: "Nexuscale AI",
+    icon: "/logo.png",
+    iconBg: "#383E56",
+    date: "June 2026 – Present",
+    points: [
+      "Build production backend features in Elixir and Phoenix, designing Ecto schemas and Phoenix contexts, optimizing SQL queries for real-time data, and shipping interactive Phoenix LiveView interfaces.",
+      "Develop AI-powered features by integrating large language models (LLMs) into the product, including prompt design, structured outputs, and streaming responses for responsive user experiences.",
+      "Design and build AI agents that use tool calling to take actions across internal services and third-party APIs, orchestrating multi-step workflows with clear guardrails, error handling, and human-in-the-loop review.",
+      "Apply retrieval-augmented generation (RAG) and context management techniques to ground agent responses in company and customer data, improving accuracy and relevance.",
+      "Leverage OTP principles and concurrent Elixir processes to run agent tasks reliably at scale, with monitoring, evaluation, and iteration on model quality, latency, and cost.",
+    ],
+  },
+  {
     title: "Full-Stack Developer / Technical Support Intern",
     companyName: "Africa’s Talking",
     icon: "/logo.png",
